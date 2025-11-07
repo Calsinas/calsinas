@@ -2,64 +2,70 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
+    <div className="min-h-screen bg-[#1a1a1a] grid grid-cols-1 md:grid-cols-5 overflow-hidden">
+      {/* Left side - Hero Image */}
+      <div className="relative col-span-2 h-screen">
+        <Image 
+          alt="hero-img" 
+          src={'https://images.pexels.com/photos/2102416/pexels-photo-2102416.jpeg'} 
+          className="w-full h-full object-cover"
+          fill
           priority
         />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+      </div>
+
+      {/* Right side - Content */}
+      <div className="col-span-3 bg-[#1a1a1a] h-screen flex flex-col justify-between p-12 md:p-16 relative">
+        {/* Top right label */}
+        <div className="absolute top-8 right-8 md:top-12 md:right-16">
+          <p className="text-white text-sm md:text-base tracking-widest font-light">PRESENTATION</p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+        {/* Main title - centered */}
+        <div className="flex-1 flex items-center justify-start">
+          <div>
+            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[15rem] xl:text-[18rem] leading-none font-black tracking-tighter">
+              CALSINAS
+            </h1>
+            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[15rem] xl:text-[18rem] leading-none font-black tracking-tighter -mt-4 md:-mt-8">
+              MAIN
+            </h1>
+          </div>
         </div>
-      </main>
+
+        {/* Bottom section */}
+        <div className="flex items-end justify-between">
+          {/* Bottom left - Company info */}
+          <div className="flex items-center gap-4">
+            <div className="w-12 h-12 md:w-14 md:h-14 rounded-full border-2 border-white flex items-center justify-center">
+              <div className="w-8 h-8 md:w-10 md:h-10 rounded-full border border-white flex items-center justify-center">
+                <div className="w-2 h-2 bg-white rounded-full"></div>
+              </div>
+            </div>
+            <div>
+              <p className="text-white text-lg md:text-xl font-bold tracking-tight">CALSINAS</p>
+              <p className="text-white text-lg md:text-xl font-bold tracking-tight">SYSTEM CO</p>
+            </div>
+          </div>
+
+          {/* Bottom right - Year in circle */}
+          <div className="w-32 h-32 md:w-40 md:h-40 rounded-full bg-gray-400/30 backdrop-blur-sm flex items-center justify-center">
+            <span className="text-[#1a1a1a] text-5xl md:text-6xl font-black">2025</span>
+          </div>
+        </div>
+
+        {/* Website URL - bottom center */}
+        <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 hidden md:block">
+          <p className="text-white text-xs tracking-widest font-light">WWW.CALSINAS.COM</p>
+        </div>
+
+        {/* Arrow icon - bottom right corner */}
+        <div className="absolute bottom-8 right-8 md:bottom-12 md:right-16">
+          <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </div>
+      </div>
     </div>
   );
 }
