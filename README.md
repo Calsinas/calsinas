@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CALSINAS MAIN
+
+The official main page of **CALSINAS** - Calculated System Intelligence by Naseem Ansari.
+
+🌐 **Live Site:** [www.calsinas.app](https://www.calsinas.app)
+
+## About
+
+This is the landing page for the CALSINAS organization, showcasing our brand identity and serving as the central hub for our digital presence. Built with modern web technologies, this site features a bold, minimalist design that reflects our commitment to precision and innovation.
+
+## Tech Stack
+
+- **Framework:** [Next.js 15](https://nextjs.org) (App Router)
+- **Styling:** Custom CSS with Tailwind CSS
+- **Font:** Roboto (Google Fonts)
+- **Deployment:** Vercel
+
+## Features
+
+- 🎨 Modern, bold typography with responsive design
+- ✨ Smooth micro-interactions and transitions
+- 📱 Fully responsive across all devices
+- 🚀 Optimized performance with Next.js Image
+- 🔗 Direct link to GitHub projects
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 18+ 
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/calsinas/calsinas.git
+
+# Navigate to the project directory
+cd calsinas
+
+# Install dependencies
+npm install
+```
+
+### Development
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+npm start
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Project Structure
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```
+calsinas/
+├── app/
+│   ├── globals.css      # Global styles and custom CSS
+│   ├── layout.tsx       # Root layout with font configuration
+│   └── page.tsx         # Main landing page
+├── public/
+│   ├── hero-img.jpeg    # Hero section image
+│   └── favicons/        # Site favicons
+└── README.md
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Design Philosophy
 
-## Deploy on Vercel
+The CALSINAS main page embraces a presentation-style layout with:
+- High-contrast dark theme (#1a1a1a background)
+- Ultra-bold typography for maximum impact
+- Minimalist UI elements
+- Strategic use of whitespace
+- Subtle animations for enhanced UX
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Links
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- 🌐 Website: [www.calsinas.app](https://www.calsinas.app)
+- 💻 GitHub: [github.com/calsinas](https://github.com/calsinas)
+
+## License
+
+© 2025 CALSINAS SYSTEM CO. All rights reserved.
+
+---
+
+Built with ❤️ by the CALSINAS team
