@@ -4,8 +4,8 @@ import "./globals.css";
 
 const roboto = Roboto({
     variable: "--font-roboto",
-    style: "italic",
-    weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+    style: "normal",
+    weight: ["500"],
     display: "swap"
 })
 

@@ -17,20 +17,20 @@ export default function Home() {
       {/* Right side - Content */}
       <div className="col-span-3 bg-[#1a1a1a] h-screen flex flex-col justify-between p-12 md:p-16 relative">
         {/* Top right label */}
-        <div className="absolute top-8 right-8 md:top-12 md:right-16">
-          <p className="text-white text-sm md:text-base tracking-widest font-light">PRESENTATION</p>
-        </div>
 
         {/* Main title - centered */}
         <div className="flex-1 flex items-center justify-start">
           <div>
-            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[15rem] xl:text-[18rem] leading-none font-black tracking-tighter">
+            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[14rem] leading-none font-black tracking-tighter">
               CALSINAS
             </h1>
-            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[15rem] xl:text-[18rem] leading-none font-black tracking-tighter -mt-4 md:-mt-8">
+            <h1 className="text-white text-[8rem] md:text-[12rem] lg:text-[14rem] leading-none font-black tracking-tighter -mt-4 md:-mt-8">
               MAIN
             </h1>
           </div>
+        </div>
+        <div className="absolute top-8 right-8 md:top-12 md:right-16">
+          <p className="text-white text-sm md:text-base tracking-widest font-light">PRESENTATION</p>
         </div>
 
         {/* Bottom section */}
